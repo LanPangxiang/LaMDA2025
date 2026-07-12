@@ -34,3 +34,8 @@ python main.py --dataset tky --batch 1024 --patience 10 --dropout --lr 0.01 --gp
 
 ## Additional Notes
 We combine the Gowalla dataset provided in Diff-POI with the location category information from STHGCN to determine the specific category of each location. Using this information, we construct trajectory sequences and perform data preprocessing accordingly.
+
+
+## Repository Link Correction
+
+Please note that the repository URL provided in the abstract of our MPDC paper was incorrect and mistakenly pointed to this LaMDA repository. The correct code repository for MPDC is [LanPangxiang/MPDC2025](https://github.com/LanPangxiang/MPDC2025). This repository contains the implementation of LaMDA and is not the official repository for MPDC. We sincerely apologize for any confusion caused by this error.
